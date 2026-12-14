@@ -1,0 +1,23 @@
+# Virtual environments & archives
+.venv/
+venv/
+env/
+.venv.zip
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model checkpoints & weights (excluded due to GitHub file size limits)
+*.pth
+*.pt
+checkpoints/*.pth
+checkpoints/*.pt
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
